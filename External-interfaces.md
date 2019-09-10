@@ -1,4 +1,5 @@
 # Overview
 
-[[images/external_interfaces.svg|alt=External interfaces]]
-[Edit](https://raw.githubusercontent.com/wiki/foundato/kelon/images/external_interfaces.png)
+
+![External interfaces](images/external_interfaces.png)
+[Edit not working in private Repo](https://raw.githubusercontent.com/wiki/foundato/kelon/images/external_interfaces.png)
