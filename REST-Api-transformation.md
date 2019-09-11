@@ -11,6 +11,6 @@ To run the example just use docker:
 
 After the container is running open Jupyter Notebook in your [browser](http://localhost:8888) and import [REST-Graph.ipynb](resources/REST-Graph.ipynb)
 
-Run all Cells and you should see the [Fruit Shop API]() from [predict8' example](https://www.predic8.de/rest-beispiel.htm):
+Run all Cells and you should see the [Fruit Shop API](https://api.predic8.de/shop/docs) from [predict8' example](https://www.predic8.de/rest-beispiel.htm):
 
 ![REST example graph](images/REST_example_graph.png)
