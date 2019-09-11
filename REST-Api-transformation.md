@@ -13,4 +13,7 @@ After the container is running open Jupyter Notebook in your [browser](http://lo
 
 Run all Cells and you should see the [Fruit Shop API](https://api.predic8.de/shop/docs) from [predict8' example](https://www.predic8.de/rest-beispiel.htm):
 
+![REST example graph](images/REST_example_graph_reflexive.png)
+
+There is also the option to set reflexive edges to false:
 ![REST example graph](images/REST_example_graph.png)
