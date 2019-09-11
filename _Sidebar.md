@@ -5,4 +5,5 @@
    * [Interface usage exploration](https://github.com/Foundato/kelon/wiki/Interface-usage-exploration)
  * In depth
    * [REST-API transformation](https://github.com/Foundato/kelon/wiki/REST-API-transformation)
+   * [Config derivation](https://github.com/Foundato/kelon/wiki/Config-format-derivation)
   * [Roadmap]()
