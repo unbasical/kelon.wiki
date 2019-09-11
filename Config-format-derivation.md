@@ -1,1 +1,1 @@
-[Config derivation](images/config_derivation.png)
+![Config derivation](images/config_derivation.png)
