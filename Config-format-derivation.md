@@ -1,7 +1,7 @@
 # First drafts
 ![Config derivation](images/config_derivation.png)
 
-# Resulting configuration yml
+# Resulting configuration
 ```yml
 # Datastores to connect to
 datastores:
