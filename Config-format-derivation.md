@@ -1,4 +1,4 @@
-# First drafts
+# First draft
 ![Config derivation](images/config_derivation.png)
 
 # Resulting configuration
