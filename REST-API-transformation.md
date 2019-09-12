@@ -1,9 +1,9 @@
 # Introduction
 In order to map a REST-Api to an existing data model, we need to find some transformation between them.
-In case of a SQL datastore the data model is already (or can easily be transformed) in graph form. This is given by the fact that entities(vertices) are linked by references (edges) to other entities. On the other hand the REST-Api itself is not directly visualizable as graph.
+In case of a SQL datastore the data model is already (or can easily be transformed) in graph form. This is given by the fact that entities(vertices) are linked by references (edges) to other entities. On the other hand the REST-API itself is not directly visualizable as graph.
 
 # Graph transformation of REST-APIs
-The following Jupyter Notebook (with Sagemath integrated) shows a possible solution to transform a REST-API into a directed graph.
+The following Jupyter Notebook (with Sagemath integrated) shows a possible solution to transform a REST-API into a directed graph. This is achieved bei either entering a manual API-Spec or pulling a valid JSON-Definition which has to be conform with the [OpenAPI Spec](https://swagger.io/docs/specification/about/).
 
 To run the example just use docker:
 
