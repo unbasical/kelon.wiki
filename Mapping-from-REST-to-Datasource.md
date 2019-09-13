@@ -10,7 +10,7 @@ If it comes to joining entities in the target database, the problem of choosing 
 
 In this case two possible API-Paths are chosen to highlight the problem of finding the "right path".
 
-** P1 (red color)
+## P1 (red color)
 represents an API call that sets rights for one user on a certain app.
 After extracting the Resource-Join (apps.users.rights) from the API-Graph (G_API) and projecting the resources to entities, we end up with the following entities we now want to join "somehow".
 
