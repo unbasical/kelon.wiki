@@ -20,8 +20,24 @@ After extracting the Resource-Join (apps.users.rights) from the API-Graph (G_API
 
 After a brief look at the Database-Graph (G_DB) we find the marked path P1 which only consists of the given entities. This indicates that we have found the desired Join-Path.
 
+(The path `users -> tags -> app_tags -> apps` can be safely ignored)
+
 ## P2 (green color)
 P2 represents an API call that filters the list of all apps by a certain tag.
+After extracting the Resource-Join (apps.tag) from G_API and projecting the resources to entities we get the entities:
+
+* apps
+* tags
+
+Now we have two possible paths which both don't only consist of both entities:
+
+1. `apps -> app_rights -> users -> tags` 
+2. `apps -> app_tags -> tags`
+
+
+The obvious path (also the shortest path) would be P2. This path could be chosen i.e. automatically.
+
+There might be a use case where you want to use P1 for this join because you want ("for some reason" ) to enforce that a user can only filter all apps by a tag that exists in any app he has rights on.
 
 # Join-Path decision (Flowchart)
 ![Flowchart join decision](images/join_decision_making_flow.png)
