@@ -2,6 +2,8 @@
 ![Config derivation](images/config_derivation.jpeg)
 
 # Resulting configuration
+
+## Configure datastores
 ```yml
 # Datastores to connect to
 datastores:
@@ -16,6 +18,46 @@ datastores:
     location: ./data/local-data.json
     in_memory: true
 
+# Entity-Schemas define the structure of the entities of one schema inside a datastore
+entity_schemas:
+  postgres:                             # Target datastore
+    appstore:                           # Target schema              
+      entities:                         # List of all entities of the schema
+        - users
+        - followers
+        - app_rights
+        - apps
+        - app_tags
+        - tags
+      links:                            # Link an entity's column to a set of other entities
+        users:                          # Table users
+          - column: id                  # Column id
+            link:                       
+              followers:                # Has foreign key constraint on table: [followers], column: [user_id]
+                column: user_id         # Resulting join would be: SELECT * FROM <schema>.users u
+              app_rights:               #                                JOIN <schema>.followers f ON u.id == f.user_id
+                column: user_id
+              tags:
+                column: creator
+              apps:
+                column: owner
+        apps:
+          - column: id
+            link:
+              app_rights:
+                column: app_id
+              app_tags:
+                column: app_id
+        tags:
+          - column: id
+            link:
+              app_tags:
+                column: tag_id
+```
+
+## Configure your API-Mapping
+
+```yml
 # Resource-Pools represent all nouns of the REST-API
 resource_pools:
   - users
@@ -64,39 +106,4 @@ join_paths:
       - tags
       - app_tags
 
-entity_schemas:
-  appstore:
-    datastore: postgres
-    entities:
-      - users
-      - followers
-      - app_rights
-      - apps
-      - app_tags
-      - tags
-
-    links:
-      users:
-        - column: id
-          link: 
-            followers:
-              column: user_id
-            app_rights:
-              column: user_id
-            tags:
-              column: creator
-            apps:
-              column: owner
-      apps:
-        - column: id
-          link:
-            app_rights:
-              column: app_id
-            app_tags:
-              column: app_id
-      tags:
-        - column: id
-          link:
-            app_tags:
-              column: tag_id
 ```
