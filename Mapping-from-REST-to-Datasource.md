@@ -31,9 +31,9 @@ After extracting the Resource-Join (apps.tag) from **G_API** and projecting the 
 
 Now we have three possible paths which both don't only consist of both entities:
 
-1. `apps -> app_rights -> users -> tags` 
+1. `apps -> users -> tags`
 2. `apps -> app_tags -> tags`
-3. `apps -> users -> tags`
+3. `apps -> app_rights -> users -> tags` 
 
 
 In this case there is no automatic solution for joining the entities automatically. If a single shortest path exists, it could be selected automatically (if you want so).
