@@ -17,3 +17,10 @@ Run all Cells and you should see the [Fruit Shop API](https://api.predic8.de/sho
 
 There is also the option to set reflexive edges to false:
 ![REST example graph](images/REST_example_graph.png)
+
+To get a better overview of the different APIs, the graph labels can also set to the entire URL of the request.
+This is very supportive when you want to find longer paths of an endpoint:
+![REST example graph colored](images/REST_example_graph_colored_full.png)
+
+Even better on the reduced graph:
+![REST example graph colored](images/REST_example_graph_colored.png)
