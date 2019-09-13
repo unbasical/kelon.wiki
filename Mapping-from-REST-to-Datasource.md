@@ -3,4 +3,10 @@ With the possibility of [transforming a REST-API into a directed graph](https://
 
 ![API transformation](images/api_transformation.jpeg)
 
-# 
+# Finding the right Join-Path
+If it comes to joining entities in the target database, the problem of choosing "the right path" quickly emerges due to the fact that there might exist multiple Join-Paths between two entities.
+
+![Join decision](images/join_decision_making.jpeg)
+
+# Join-Path decision (Flowchart)
+![Flowchart join decision](images/join_decision_making_flow.png)
