@@ -23,21 +23,22 @@ After a brief look at the Database-Graph (**G_DB**) we find the marked path **P1
 (The path `users -> tags -> app_tags -> apps` can be safely ignored)
 
 ## Green paths
-**P1** and **P2** represent an API call that filters the list of all apps by a certain tag.
+**P1**, **P2** and **P3** represent an API call that filters the list of all apps by a certain tag.
 After extracting the Resource-Join (apps.tag) from **G_API** and projecting the resources to entities we get the entities:
 
 * apps
 * tags
 
-Now we have two possible paths which both don't only consist of both entities:
+Now we have three possible paths which both don't only consist of both entities:
 
 1. `apps -> app_rights -> users -> tags` 
 2. `apps -> app_tags -> tags`
+3. `apps -> users -> tags`
 
 
-The obvious path (also the shortest path) would be **P2**. This path could be chosen i.e. automatically.
+In this case there is no automatic solution for joining the entities automatically. If a single shortest path exists, it could be selected automatically (if you want so).
 
-There might be a use case where you want to use **P1** for this join because you want ("for some reason" ) to enforce that a user can only filter all apps by a tag that exists in any app he has rights on.
+On the other hand there might be a use case where **P3** should be used for this join because you want ("for some reason" ) to enforce that a user can only filter all apps by a tag that exists in any app he has rights on.
 
 # Join-Path decision (Flowchart)
 ![Flowchart join decision](images/join_decision_making_flow.png)
