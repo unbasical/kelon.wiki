@@ -4,6 +4,7 @@
 # Resulting configuration
 
 ## Configure datastores
+#### **`datastores.yml`**
 ```yml
 # Datastores to connect to
 datastores:
@@ -56,7 +57,7 @@ entity_schemas:
 ```
 
 ## Configure your API-Mapping
-
+#### **`api.yml`**
 ```yml
 # Resource-Pools represent all nouns of the REST-API
 resource_pools:
