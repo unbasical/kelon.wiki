@@ -8,5 +8,16 @@ If it comes to joining entities in the target database, the problem of choosing 
 
 ![Join decision](images/join_decision_making.jpeg)
 
+In this case two possible API-Paths are chosen to highlight the problem of finding the "right path".
+
+P1 (red color) represents an API call that sets rights for one user on a certain app.
+After extracting the Resource-Join (apps.users.rights) from the API-Graph (G_API) and projecting the resources to entities, we end up with the following entities we now want to join "somehow".
+
+* apps
+* users
+* app_rights
+
+After a brief look at the Database-Graph (G_DB) we find the marked path P1 which only consists of the given entities. This indicates that we have found the desired Join-Path.
+
 # Join-Path decision (Flowchart)
 ![Flowchart join decision](images/join_decision_making_flow.png)
