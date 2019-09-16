@@ -7,16 +7,22 @@
 ```yml
 # Datastores to connect to
 datastores:
-  postges:
-    host: "localhost"
-    port: 5432
-    database: posgres
-    user: postgres
-    password: SuperSecure
-    default_schema: default
+  postgres:
+    type: postgres
+    connection:
+      host: "localhost"
+      port: 5432
+      database: postgres
+      user: postgres
+      password: SuperSecure
+    metadata:
+      default_schema: default
   local-json:
-    location: ./data/local-data.json
-    in_memory: true
+    type: file
+    connection:
+      location: ./data/local-data.json
+    metadata:
+      in_memory: true
 
 # Entity-Schemas define the structure of the entities of one schema inside a datastore
 entity_schemas:
