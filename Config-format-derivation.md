@@ -73,7 +73,7 @@ postgres:
     - readers
     - right
     - tags
-    
+
   # Resource-Pool-Groups help to absorb fuzzy REST-API namings
   resource_pool_groups:
     appRights:                        # Name
@@ -83,23 +83,13 @@ postgres:
 
   # Resource-Links link Resource-Pools or Resource-Pool-Groups to Entities in Datastores
   resource_links:
-    users: users                      # <Resource-Pool / Resource-Pool-Group>: Entity
-    followers: followers
-    apps: apps
-    appRights: app_rights
-    tags: tags
+    appRights: app_rights             # <Resource-Pool / Resource-Pool-Group>: Entity
 
   # Join-Paths apply custom linking of API-Paths to Join-Paths in the target datasource
   join_paths:
-    resources:                        # Define Join-Paths for all resources (Extracted from REST-API)
-      apps.tag:                         # Unique Resource-Paths
-        - apps                          # Array representing the Join-Path in datastore (!!! ORDER IMPORTANT !!!)
-        - app_rights
-        - users
-        - tags
-    entities:                         # Define Join-Paths for all entities (After mapping from Resources is applied)                 
-      users.app_tags:                   # Unique Entity-Paths
-        - users                         # Array representing the Join-Path in datastore (!!! ORDER IMPORTANT !!!)
-        - tags
-        - app_tags
+    apps.tag:                         # Unique Resource-Paths
+      - apps                          # Array representing the Join-Path in datastore (!!! ORDER IMPORTANT !!!)
+      - app_rights
+      - users
+      - tags
 ```
