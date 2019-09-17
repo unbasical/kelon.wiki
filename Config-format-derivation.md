@@ -1,6 +1,6 @@
 # First draft
 ![Config derivation](images/config_derivation.jpeg)
-
+[[View]](https://raw.githubusercontent.com/wiki/Foundato/kelon/images/config_derivation.png)
 # Resulting configuration
 
 #### **`datastores.yml`**
