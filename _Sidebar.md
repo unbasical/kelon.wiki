@@ -6,5 +6,5 @@
  * In depth
    * [REST transformation](https://github.com/Foundato/kelon/wiki/REST-API-transformation)
    * [Config derivation](https://github.com/Foundato/kelon/wiki/Config-format-derivation)
-   * [REST to Datasource](https://github.com/Foundato/kelon/wiki/Mapping-from-REST-to-Datasource)
+   * [REST to Datastore](https://github.com/Foundato/kelon/wiki/Mapping-from-REST-to-Datastore)
   * [Roadmap]()
