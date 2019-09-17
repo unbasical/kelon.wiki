@@ -63,7 +63,7 @@ entity_schemas:
 
 #### **`api.yml`**
 ```yml
-# Assign all Resources to a specific datasource
+# Assign all Resources to a specific datastore
 postgres:
   # Resource-Pools represent all nouns of the REST-API
   resource_pools:
@@ -85,7 +85,7 @@ postgres:
   resource_links:
     appRights: app_rights             # <Resource-Pool / Resource-Pool-Group>: Entity
 
-  # Join-Paths apply custom linking of API-Paths to Join-Paths in the target datasource
+  # Join-Paths apply custom linking of API-Paths to Join-Paths in the target datastore
   join_paths:
     apps.tag:                         # Unique Resource-Paths
       - apps                          # Array representing the Join-Path in datastore (!!! ORDER IMPORTANT !!!)
