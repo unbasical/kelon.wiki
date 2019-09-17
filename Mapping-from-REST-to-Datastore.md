@@ -2,6 +2,7 @@
 With the possibility of [transforming a REST-API into a directed graph](https://github.com/Foundato/kelon/wiki/REST-API-transformation) in mind, we are now able to find a transformation between the resources from the REST-API and the actual datastore entities.
 
 ![API transformation](images/api_transformation.jpeg)
+[[View]](https://raw.githubusercontent.com/wiki/Foundato/kelon/images/api_transformation.png)
 
 # Finding the right Join-Path
 If it comes to joining entities in the target database, the problem of choosing "the right path" quickly emerges due to the fact that there might exist multiple Join-Paths between two entities.
