@@ -8,6 +8,7 @@ With the possibility of [transforming a REST-API into a directed graph](https://
 If it comes to joining entities in the target database, the problem of choosing "the right path" quickly emerges due to the fact that there might exist multiple Join-Paths between two entities.
 
 ![Join decision](images/join_decision_making.jpeg)
+[[View]](https://raw.githubusercontent.com/wiki/Foundato/kelon/images/join_decision_making.png)
 
 In this case two possible API-Paths are chosen to highlight the problem of finding the "right path".
 
@@ -43,3 +44,4 @@ On the other hand there might be a use case where **P3** should be used for this
 
 # Join-Path decision (Flowchart)
 ![Flowchart join decision](images/join_decision_making_flow.png)
+[[View]](https://raw.githubusercontent.com/wiki/Foundato/kelon/images/join_decision_making_flow.png)
