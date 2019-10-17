@@ -1,4 +1,3 @@
-# Configuration files
 #### **`datastores.yml`**
 ```yml
 # Datastores to connect to
