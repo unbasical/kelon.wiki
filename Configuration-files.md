@@ -30,61 +30,27 @@ entity_schemas:
         - apps
         - app_tags
         - tags
-      links:                            # Link an entity's column to a set of other entities
-        users:                          # Table users
-          - column: id                  # Column id
-            link:                       
-              followers:                # Has foreign key constraint on table: [followers], column: [user_id]
-                column: user_id         # Resulting join would be: SELECT * FROM <schema>.users u
-              app_rights:               #                                JOIN <schema>.followers f ON u.id == f.user_id
-                column: user_id
-              tags:
-                column: creator
-              apps:
-                column: owner
-        apps:
-          - column: id
-            link:
-              app_rights:
-                column: app_id
-              app_tags:
-                column: app_id
-        tags:
-          - column: id
-            link:
-              app_tags:
-                column: tag_id
 ```
 
 #### **`api.yml`**
 ```yml
-# Assign all Resources to a specific datastore
-postgres:
-  # Resource-Pools represent all nouns of the REST-API
-  resource_pools:
-    - users
-    - followers
-    - apps
-    - readers
-    - right
-    - tags
-
-  # Resource-Pool-Groups help to absorb fuzzy REST-API namings
-  resource_pool_groups:
-    appRights:                        # Name
-      resources:                      # List of contained resource pools
-        - readers
-        - right
-
-  # Resource-Links link Resource-Pools or Resource-Pool-Groups to Entities in Datastores
-  resource_links:
-    appRights: app_rights             # <Resource-Pool / Resource-Pool-Group>: Entity
-
-  # Join-Paths apply custom linking of API-Paths to Join-Paths in the target datastore
-  join_paths:
-    apps.tag:                         # Unique Resource-Paths
-      - apps                          # Array representing the Join-Path in datastore (!!! ORDER IMPORTANT !!!)
-      - app_rights
-      - users
-      - tags
+apis:
+  # Route all requests starting with /api/mysql to mysql database
+  - path-prefix: /api/mysql
+    datastore: mysql
+    mappings:
+      - path: /apps/.*                   # Matches [GET,POST,PUT,DELETE,PATCH] /api/mysql/apps/.*
+        package: applications.mysql
+      - path: /apps/[\d]+               # Matches [GET,POST,PUT,DELETE,PATCH] /api/mysql/apps/[\d]+
+        package: applications.mysql
+      - path: /apps/[\d]+               # Only matches GET /api/mysql/apps/[\d]+
+        package: applications.mysql
+        methods:
+          - GET
+  # All other requests are routed to postgres
+  - path-prefix: /api/.*?
+    datastore: pg
+    mappings:
+      - path: /apps/.*
+        package: applications.pg
 ```
