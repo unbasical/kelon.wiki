@@ -3,3 +3,5 @@ Each Datastore has the task to translate a so called Query-AST into its native q
 
 # AST-Design
 ![Query-AST](images/Query-AST.png)
+
+It is worth mentioning that the Method Walk of every Node of the Query-AST walks the entire subtree buttom-up & left-right.
