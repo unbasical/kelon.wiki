@@ -5,7 +5,7 @@
    * [Interface usage exploration](https://github.com/Foundato/kelon/wiki/Interface-usage-exploration)
  * In depth
    * [REST transformation](https://github.com/Foundato/kelon/wiki/REST-API-transformation)
-   * [Config derivation](https://github.com/Foundato/kelon/wiki/Config-format-derivation)
+   * [Configuration files](https://github.com/Foundato/kelon/wiki/Configuration-files)
    * [REST to Datastore](https://github.com/Foundato/kelon/wiki/Mapping-from-REST-to-Datastore)
  * Software design
    * [Components](https://github.com/Foundato/kelon/wiki/Component-diagram)
