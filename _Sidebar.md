@@ -6,6 +6,7 @@
  * In depth
    * [REST transformation](https://github.com/Foundato/kelon/wiki/REST-API-transformation)
    * [Configuration files](https://github.com/Foundato/kelon/wiki/Configuration-files)
+   * [Request Mapping](https://github.com/Foundato/kelon/wiki/Request-mapping)
    * [REST to Datastore](https://github.com/Foundato/kelon/wiki/Mapping-from-REST-to-Datastore)
  * Software design
    * [Components](https://github.com/Foundato/kelon/wiki/Component-diagram)
